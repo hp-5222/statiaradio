@@ -47,6 +47,7 @@ const stations = {
       { title: "7 rings", artist: "Ariana Grande", length: 184000, link: "QYh6mYIJG2Y", weight: 0.5 },
       { title: "Into You", artist: "Ariana Grande", length: 254000, link: "1ekZEVeXwek", weight: 2 },
       { title: "Opalite", artist: "Taylor Swift", length: 238000, link: "3PJC6uPIekc", weight: 15 },
+      { title: "Flower In A Hurricane", artist: "Tame Impala, SZA, King Gizzard & The Lizard Wizard", length: 228000, link: "HFZepe6p5m2xrc0i", weight: 10 },
       
       { title: "All I Want For Christmas Is You", artist: "Mariah Carey", length: 242000, link: "aAkMkVFwAoo", weight: 20, special:"holiday"},
       { title: "Christmas Tree Farm", artist: "Taylor Swift", length: 227000, link: "Ozk8xq0Lp1g", weight: 7, special:"holiday"},
