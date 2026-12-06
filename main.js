@@ -292,6 +292,10 @@ const stations = {
       { title: "Don't Start Now", artist: "Dua Lipa", length: 182000, link: "oygrmJFKYZY", weight: 7 },
       { title: "Houdini", artist: "Dua Lipa", length: 189000, link: "suAR1PYFNYA", weight: 7 },
       { title: "Paint The Town Red", artist: "Doja Cat", length: 296000, link: "m4_9TFeMfJE", weight: 6 },
+      { title: "DANCE...", artist: "Slayyyter", length: 288000, link: "0W-N1DqpmiM", weight: 7 },
+      { title: "i think he's got a girl", artist: "Slayyyter", length: 217000, link: "fPA28AfG-JY", weight: 5 },
+      { title: "brand new chanel$", artist: "Slayyyter", length: 240000, link: "oQfWa3WQXqg", weight: 8 },
+      { title: "hey boyyy", artist: "Slayyyter", length: 280000, link: "CY_mohRjzqM", weight: 5 },
     ]  
   },
 };
