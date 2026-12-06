@@ -9,6 +9,7 @@ const stationsConfig = {
   S1CF: { logo: "S1FW_logo.png" },
   S1AZ: { logo: "S1AZ_logo.png" },
   S1JR: { logo: "S1FW_logo.png" },
+  S1JY: { logo: "S1FW_logo.png" },
 };
 document.getElementById('nowPlaying').after(logo);
 
